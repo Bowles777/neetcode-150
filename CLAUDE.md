@@ -2,6 +2,16 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Setup (one-time)
+
+```bash
+# TypeScript
+npm install -g typescript ts-node
+
+# Java: requires JDK 11+
+# Python: requires Python 3.8+
+```
+
 ## Running Solutions
 
 ```bash
@@ -22,7 +32,17 @@ No test framework is set up — solutions are standalone files.
 
 ## Architecture
 
-This repo is a flat collection of solutions organized by NeetCode category. Each category is a top-level folder. Within each category, every problem gets its own subfolder named in kebab-case. Language files live inside that subfolder.
+This repo is a flat collection of solutions organized by NeetCode category. Each category is a top-level folder:
+
+```
+arrays-hashing/    two-pointers/      sliding-window/    stack/
+binary-search/     linked-list/       trees/             tries/
+heap-priority-queue/  backtracking/   graphs/            advanced-graphs/
+1d-dynamic-programming/  2d-dynamic-programming/  greedy/  intervals/
+math-geometry/     bit-manipulation/
+```
+
+Within each category, every problem gets its own subfolder named in kebab-case. Language files live inside that subfolder.
 
 ```
 arrays-hashing/

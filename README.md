@@ -1,8 +1,8 @@
 # NeetCode 150
 
-![Progress](https://img.shields.io/badge/Progress-0%2F150-red?style=flat-square)
+![Progress](https://img.shields.io/badge/Progress-1%2F150-red?style=flat-square)
 
-**TypeScript: 0 | Java: 0 | Python: 0 | Total: 0/150**
+**TypeScript: 0 | Java: 1 | Python: 0 | Total: 1/150**
 
 Solutions to the [NeetCode 150](https://neetcode.io/roadmap) problem set in TypeScript, Java, and Python.
 
@@ -10,7 +10,7 @@ Solutions to the [NeetCode 150](https://neetcode.io/roadmap) problem set in Type
 
 | Category | Solved |
 |---|---|
-| [Arrays & Hashing](./arrays-hashing/) | 0 / 9 |
+| [Arrays & Hashing](./arrays-hashing/) | 1 / 9 |
 | [Two Pointers](./two-pointers/) | 0 / 5 |
 | [Sliding Window](./sliding-window/) | 0 / 6 |
 | [Stack](./stack/) | 0 / 7 |
@@ -28,13 +28,13 @@ Solutions to the [NeetCode 150](https://neetcode.io/roadmap) problem set in Type
 | [Intervals](./intervals/) | 0 / 6 |
 | [Math & Geometry](./math-geometry/) | 0 / 8 |
 | [Bit Manipulation](./bit-manipulation/) | 0 / 7 |
-| **Total** | **0 / 150** |
+| **Total** | **1 / 150** |
 
 ## All Problems
 
 | # | Problem | Category | Difficulty | TS | Java | Python | Notes |
 |---|---------|----------|------------|----|------|--------|-------|
-| 1 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Arrays & Hashing | Easy | - | - | - | |
+| 1 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Arrays & Hashing | Easy | - | [Java](./arrays-hashing/contains-duplicate/ContainsDuplicate.java) | - | |
 | 2 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Arrays & Hashing | Easy | - | - | - | |
 | 3 | [Two Sum](https://leetcode.com/problems/two-sum/) | Arrays & Hashing | Easy | - | - | - | |
 | 4 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Arrays & Hashing | Medium | - | - | - | |
